@@ -1,3 +1,3 @@
 ## hello git
 
-- я пишу это из ветки 'branch1'
+I'm adding this from "branch1"
